@@ -17,7 +17,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
 	<PackageReleaseNotes>
-		1) Updated ParserException class to hold data entity identifier.
+		1) Updated to eliminate vilnerability in Microsoft.Build.Tasks.Git. See Microsoft Security Advisory CVE-2026-62900.
 	</PackageReleaseNotes>
     <Description>
 		This library supports parsers built by Solidsoft Reply.
@@ -26,7 +26,7 @@
 		--------------
 		$(PackageReleaseNotes)
     </Description>
-	<Version>1.0.3</Version>
+	<Version>1.0.4</Version>
 	<PublishRepositoryUrl>true</PublishRepositoryUrl>
 	<GenerateDocumentationFile>true</GenerateDocumentationFile>
 	<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
